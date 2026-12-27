@@ -1,0 +1,98 @@
+{
+  "format": "ostroext/v2",
+  "id": "com.ostro.sample.summervibes",
+  "slug": "com.ostro.sample.summervibes",
+  "name": "Summer Vibes 3D LUTs (6 Grades)",
+  "kind": "filter",
+  "category": "filters",
+  "version": "2.0.0",
+  "minEditorVersion": "2.0.0",
+  "tier": "Tier 1 · 3D LUT Bundle",
+  "publisher": "Ostro Official",
+  "publisherId": "pub.ostro.official",
+  "description": "6 warm coastal color grades: Beach Haze, Pool Cyan, Golden Sand, Sunburn, Tropical Mist, and Lemonade.",
+  "supportedPlatforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "permissions": [
+    "render:pass",
+    "ui:slot",
+    "timeline:write"
+  ],
+  "panel": "filters",
+  "items": [
+    {
+      "id": "lut-summer-1",
+      "panel": "filters",
+      "name": "Beach Haze",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    },
+    {
+      "id": "lut-summer-2",
+      "panel": "filters",
+      "name": "Pool Cyan",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    },
+    {
+      "id": "lut-summer-3",
+      "panel": "filters",
+      "name": "Golden Sand",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    },
+    {
+      "id": "lut-summer-4",
+      "panel": "filters",
+      "name": "Sunburn",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    },
+    {
+      "id": "lut-summer-5",
+      "panel": "filters",
+      "name": "Tropical Mist",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    },
+    {
+      "id": "lut-summer-6",
+      "panel": "filters",
+      "name": "Lemonade",
+      "category": "Summer",
+      "kind": "effect",
+      "effectKind": "filter",
+      "durationSec": 4,
+      "accent": "#f59e0b",
+      "badge": "Summer LUT"
+    }
+  ],
+  "sha256": "6cc23f7dc03e380fefcc5b8dc0af78bc56d0c757c51d38d2f4ddb5206d6d762f",
+  "signature": "TUR9rQPVZNgljJCv64eZitwzVXuN2ARieW6R6SZ2kGb/p1oJUifpEt/T125LxZlgeJw4yu1kvZDrDOB+MDskDg==",
+  "publicKey": "MCowBQYDK2VwAyEAIvTF8kbviflM+jiKn1GjP2NnOOQ822ZaeSkLcv089ao=",
+  "algorithm": "Ed25519+SHA-256",
+  "publishedAt": "2026-12-25T00:00:00.000Z"
+}

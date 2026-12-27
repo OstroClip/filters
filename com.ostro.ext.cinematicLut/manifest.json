@@ -1,0 +1,84 @@
+{
+  "product": "editor",
+  "format": "ostroext/v2",
+  "id": "com.ostro.ext.cinematicLut",
+  "slug": "com.ostro.ext.cinematicLut",
+  "type": "filters",
+  "kind": "filter",
+  "name": "Kodak 2383 Film Print .cube LUT",
+  "version": "2.0.0",
+  "category": "filters",
+  "summary": "Authentic theatrical Kodak Vision3 2383 print film emulation 3D .cube LUT with halation roll-off.",
+  "author": "Ostro Official",
+  "publisherId": "pub.ostro.official",
+  "publisherTier": "Tier 1 · ACEScct .cube LUT",
+  "license": "MIT",
+  "minEditorVersion": "2.0.0",
+  "supportedPlatforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "permissions": [
+    "render:pass",
+    "ui:slot",
+    "timeline:write"
+  ],
+  "keywords": [
+    "ostroclip",
+    "filters",
+    "filter"
+  ],
+  "repoUrl": "https://github.com/OstroClip/extensions/tree/main/extensions/filters/com.ostro.ext.cinematicLut",
+  "repositoryDirectory": "extensions/filters/com.ostro.ext.cinematicLut",
+  "files": [
+    "manifest.json",
+    "README.md",
+    "ostroext.json",
+    "lut/com.ostro.ext.cinematicLut.cube"
+  ],
+  "payload": {
+    "format": "ostroext/v2",
+    "id": "com.ostro.ext.cinematicLut",
+    "slug": "com.ostro.ext.cinematicLut",
+    "name": "Kodak 2383 Film Print .cube LUT",
+    "kind": "filter",
+    "category": "filters",
+    "version": "2.0.0",
+    "minEditorVersion": "2.0.0",
+    "tier": "Tier 1 · ACEScct .cube LUT",
+    "publisher": "Ostro Official",
+    "publisherId": "pub.ostro.official",
+    "description": "Authentic theatrical Kodak Vision3 2383 print film emulation 3D .cube LUT with halation roll-off.",
+    "supportedPlatforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "permissions": [
+      "render:pass",
+      "ui:slot",
+      "timeline:write"
+    ],
+    "panel": "filters",
+    "cubeLut": "TITLE \"Kodak_2383_Print\"\nLUT_3D_SIZE 2\n0.00 0.01 0.02\n0.95 0.02 0.03\n0.01 0.94 0.03\n0.98 0.95 0.05\n0.02 0.03 0.93\n0.96 0.04 0.95\n0.03 0.95 0.96\n1.00 0.99 0.97\n",
+    "items": [
+      {
+        "id": "lut-kodak-2383",
+        "panel": "filters",
+        "name": "Kodak 2383 Print",
+        "category": "Cinematic",
+        "kind": "effect",
+        "effectKind": "filter",
+        "durationSec": 4,
+        "accent": "#7e22ce",
+        "badge": ".cube LUT"
+      }
+    ],
+    "sha256": "9c89a40506a2421719c0419073f03d3024be88224fe24d6aa4c617ec834bc462",
+    "signature": "okuM6FlooOzN8KhBD3OMmLdiFBA3NkkVsqOBBnIW3Qkpn2RN5C4L4SlvLGwOakl/FR9H3xm7u7X1hfZBK8QyCw==",
+    "publicKey": "MCowBQYDK2VwAyEAIvTF8kbviflM+jiKn1GjP2NnOOQ822ZaeSkLcv089ao=",
+    "algorithm": "Ed25519+SHA-256",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  }
+}
